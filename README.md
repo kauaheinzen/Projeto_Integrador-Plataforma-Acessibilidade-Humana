@@ -2,7 +2,14 @@
 
 Projeto integrador do curso Técnico em Desenvolvimento de Sistemas do SENAC. A proposta é apoiar a consulta e o compartilhamento de informações sobre acessibilidade em estabelecimentos e caminhos, aproximando conteúdos de Algoritmos, Banco de Dados, Programação Orientada a Objetos e Requisitos.
 
-> **Estado atual:** o código deste repositório é um protótipo executado no terminal. O documento de requisitos descreve uma plataforma mais ampla; funcionalidades como interface web, mapa, pesquisa com filtros e fluxos de denúncias ainda não estão integradas ao menu da aplicação.
+> ## Autores
+ 
+- Filipe Rocha
+- Kauã Heinzen
+- Pedro Soares
+ 
+---
+
 
 ## Funcionalidades disponíveis
 
