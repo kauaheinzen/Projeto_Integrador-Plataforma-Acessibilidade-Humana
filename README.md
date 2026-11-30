@@ -50,13 +50,7 @@ O projeto também contém um modelo de denúncias, mas não há um fluxo de den�
    cd Projeto_Integrador-Plataforma-Acessibilidade-Humana
    ```
 
-1. Crie no MySQL o banco de dados esperado pela aplicação:
 
-   ```sql
-   CREATE DATABASE PI_Acessibilidade_Urbana;
-   ```
-
-1. **Configure a conexão com o banco antes de executar.** Atualmente, os parâmetros de conexão estão definidos diretamente em `Data/AppDbContext.cs`. Ajuste-os para o seu ambiente local e não publique senhas nem outros segredos no repositório. Para uso compartilhado, recomenda-se mover a connection string para configuração local ou variável de ambiente.
 
 1. Instale a ferramenta de linha de comando do Entity Framework Core, se ainda não estiver instalada, e aplique as migrations:
 
