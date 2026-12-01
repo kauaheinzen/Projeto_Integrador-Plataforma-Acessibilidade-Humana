@@ -6,8 +6,6 @@ Projeto integrador do curso Técnico em Desenvolvimento de Sistemas do SENAC. A 
  
 - Filipe Rocha
 - Kauã Heinzen
-- Pedro Soares
- 
 ---
 
 
