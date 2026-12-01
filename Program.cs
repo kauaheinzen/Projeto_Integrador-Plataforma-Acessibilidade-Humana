@@ -2,6 +2,15 @@
 
 bool sair = false;
 bool logado = false;
+try
+{
+    await Usuario.CadastrarUsuario(Usuario, "962.127.100-23", "Usuario@gmail.com", 123);
+    await Estabelecimento.CadastrarEstabelecimento("Fábrica", "12.345.678/0001-90", -23.5505, -46.6333, "1234-5678");
+    await Caminho.CadastrarCaminho(-23.5505, -46.6333, await Estabelecimento.ObterEstabelecimentoPorIdOuCnpj("1"), 4.5, "Caminho para a fábrica");
+}
+catch
+{
+}
 while (!sair)
 {
     Console.Clear();
